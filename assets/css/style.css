@@ -637,7 +637,7 @@ body.menu-open .site-header .nav-toggle span {
   align-items: center;
   gap: 12px;
   margin: 0 0 26px;
-  font-size: 13px;
+  font-size: 15px;
   font-weight: 600;
   line-height: 1.5;
   letter-spacing: 0.14em;
@@ -2022,7 +2022,7 @@ body.menu-open .site-header .nav-toggle span {
   .hero-eyebrow {
     gap: 9px;
     margin-bottom: 20px;
-    font-size: 11px;
+    font-size: 13px;
     letter-spacing: 0.11em;
     line-height: 1.55;
   }
@@ -2241,7 +2241,21 @@ body.menu-open .site-header .nav-toggle span {
 }
 
 @media (max-width: 520px) {
-  .site-header .brand-text {
+  .site-header .brand-mark {
+    display: none;
+  }
+
+  .site-header .brand-text strong {
+    font-size: 1.42rem;
+  }
+
+  .site-header .brand-text span {
+    margin-top: 3px;
+    font-size: 0.54rem;
+    letter-spacing: 0.09em;
+  }
+
+  .header-wa {
     display: none;
   }
 
@@ -2318,6 +2332,20 @@ body.menu-open .site-header .nav-toggle span {
 }
 
 @media (max-width: 360px) {
+  .site-header .brand-text strong {
+    font-size: 1.32rem;
+  }
+
+  .site-header .brand-text span {
+    font-size: 0.48rem;
+    letter-spacing: 0.06em;
+  }
+
+  .site-header .header-cta {
+    padding: 8px 12px;
+    font-size: 12px;
+  }
+
   .contact-line strong {
     font-size: 0.72rem;
   }
